@@ -1,7 +1,7 @@
 BYI !! у меня почти каждые два часа оффают свет так шо если я лопаюсь мне отьебнули свет либо я уснула хз ХАХАХ
 
 ⠀⠀
-   ⠀⠀⠀⠀⠀⠀⠀⠀ ⠀⠀⠀⠀⠀⠀⠀<img width="500" height="375" alt="tumblr_navn1v3dd91s6banvo9_500" src="https://github.com/user-attachments/assets/ca378d93-0c68-4110-90e8-4d8a96034887" />
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ip6fmm2w4v6xgt6zmozh4qtjom&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=fafafa&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=31ip6fmm2w4v6xgt6zmozh4qtjom&redirect=true)
 
  ⠀⠀⠀⠀
    ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<ins> dni </ins>⠀⠀                                                                                                                                     
