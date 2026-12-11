@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nightanswers&label= ₍ᐢ..ᐢ₎♡&color=3e4d2f&style=for-the-badge" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=nightanswers&label=]₍ᐢ..ᐢ₎♡&color=3e4d2f&style=for-the-badge" alt="profile views"/>
 </p>
 
 I'm a good person, I'm a powerful person<br>
