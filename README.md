@@ -1,7 +1,6 @@
 <p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=nightanswers&label=⊹ ࣪ ˖&color=000000&style=for-the-badge"
-    alt="profile views"
+  <img src="https://komarev.com/ghpvc/?username=nightanswers&label=⊹˖&color=000000&style=for-the-badge" alt="profile views"/>
+</p>
 
 I'm a good person, I'm a powerful person<br>
 I don't believe in evil<br>
