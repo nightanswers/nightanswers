@@ -1,7 +1,3 @@
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=nightanswers&label=⊹ ࣪ ˖ ໒꒱&color=576f3b&style=for-the-badge"
-    alt="profile views"<br>
 I'm a good person, I'm a powerful person<br>
 I don't believe in evil<br>
 I think that evil is an idea created by others to avoid dealing with their own nature<br>
