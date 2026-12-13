@@ -18,3 +18,6 @@ But I would only affect them in good ways<br>
 I don't waste time on evil<br>
 I'm a good person
 
+<p align="center">
+𝗠𝗮𝗶𝗻 𝗙𝗗'𝘀 :
+ᴜɴꜱᴛᴀʙʟᴇꜱᴍᴘ(ᴘʟꜱ ɴᴏ ꜱᴘᴏɪʟᴇʀꜱ!!) ; ᴄʟᴀꜱꜱ ᴏꜰ '09 ; ʀᴇᴠᴇʀꜱᴇ:1999 ; ᴅᴇʟᴛᴀʀᴜɴᴇ ; ᴏᴍᴏʀɪ ; ꜱᴛᴇɪɴꜱ;ɢᴀᴛᴇ ; ɴꜱᴏ ; ᴘᴀʀᴀꜱɪᴛᴇ ɪɴ ʟᴏᴠᴇ ; ᴢ.ᴀ.ᴛ.ᴏ ; ᴍᴏɴᴏɢᴀᴛᴀʀɪ ɴᴅ ꜱᴜᴍ ᴍᴏʀᴇ..
