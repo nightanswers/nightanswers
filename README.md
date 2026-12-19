@@ -2,7 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=nightanswers&label=(˶ˆ꒳ˆ˵)&color=ffe2fb&style=for-the-badge" alt="profile views"/>
 </p>
 
-<img width="576" height="324" alt="image" src="https://github.com/user-attachments/assets/8dadc580-219d-49c4-ab8c-c1b615fea2e5" />
+
 
 <p align="center">
 𝗠𝗮𝗶𝗻 𝗙𝗗'𝘀 :<br>
