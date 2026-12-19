@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nightanswers&label=(˶ˆ꒳ˆ˵)&color=eec2e1&style=for-the-badge" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=nightanswers&label=(˶ˆ꒳ˆ˵)&color=eec2e1&style=for-the-badge" alt="profile views"/><br>
 
 <img width="540" height="304" alt="tumblr_pvgy325dRK1qemas4o2_540" src="https://github.com/user-attachments/assets/3276c885-4bac-4c6e-97e6-11e641a47c9d" />
 
