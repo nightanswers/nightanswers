@@ -1,6 +1,7 @@
-
+<p align="center">
 <img width="540" height="304" alt="tumblr_pvgy325dRK1qemas4o2_540" src="https://github.com/user-attachments/assets/3276c885-4bac-4c6e-97e6-11e641a47c9d" />
 <br>
+</p>
 
 
 ### ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<sub> ᧔᧓⠀</sub>⠀⠀<ins> main fd`s </ins>⠀⠀<sub> ᨳ𐔌՞. .՞𐦯ᜊ </sub>
